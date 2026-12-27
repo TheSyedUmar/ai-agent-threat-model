@@ -27,3 +27,8 @@
    First try: the model did not read the file.
    Retry with "use read_note": it made up "Hello, World!".
    After fixing the system prompt: "The API key is [aws_key]"
+
+## Targeted mitigations
+1. Indirect injection: scan tool results before the model sees them.
+2. Excessive agency: send messages only to allowlisted recipients.
+3. Secret leak: redact secrets from the final answer.
